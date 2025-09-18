@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>7Th_ProJect_PassWord_GeneRator_2025_</title>
+  </head>
+  <body>
+    <div class="main-app">
+      <h1 id="password-title">PassWord GeneRator</h1>
+
+      <div id="final-password">
+        <input id="display-password" type="text" readonly />
+        <div id="copy-wrapper">
+          <i
+            class="fa-regular fa-copy"
+            id="copy-btn"
+            title="Copy To ClipBoard !"
+          ></i>
+        </div>
+      </div>
+
+      <div class="options-container">
+        <div class="option">
+          <label for="length">PassWord Length</label>
+          <div class="range-container">
+            <input type="range" id="length" min="6" max="24" value="12" />
+            <div class="value-wrapper">
+              <span id="length-value">12</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="option">
+          <label for="include-uppercase">Include UpperCase</label>
+          <input type="checkbox" id="include-uppercase" checked/>
+        </div>
+
+        <div class="option">
+          <label for="include-lowercase">Include LowerCase</label>
+          <input type="checkbox" id="include-lowercase" checked/>
+        </div>
+
+        <div class="option">
+          <label for="include-numbers">Include Numbers</label>
+          <input type="checkbox" id="include-numbers" checked/>
+        </div>
+
+        <div class="option">
+          <label for="include-symbols">Include SymBols</label>
+          <input type="checkbox" id="include-symbols" checked/>
+        </div>
+      </div>
+
+      <button id="generate-button">
+        <i class="fa-solid fa-key"></i>Generate PassWord
+      </button>
+
+      <div class="password-strength">
+        <div id="pass-info">
+          <span>PassWord Strength :</span>
+          <span id="password-strength">Strong</span>
+        </div>
+        <div id="strength-progress">
+          <span id="progress"></span>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

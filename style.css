@@ -1,0 +1,261 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+:root {
+  --weak-color: #fc8181;
+  --medium-color: #fbd38d;
+  --strong-color: #68d391;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(60deg, #315376, #464776);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.main-app {
+  background-color: #f6f7f9;
+  padding: 1.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+#password-title {
+  color: #325475;
+  text-align: center;
+  position: relative;
+  padding-bottom: 5px;
+  text-wrap: nowrap;
+  font-size: 25px;
+}
+
+#password-title::after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 4px;
+  background-color: #1d4572;
+  border-radius: 10px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.main-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 12px;
+}
+
+#final-password {
+  width: 100%;
+  position: relative;
+  margin-top: 1rem;
+}
+
+#final-password > input {
+  width: 100%;
+  padding: 15px;
+  outline: 0;
+  border: 1px solid #e9eef4;
+  border-radius: 4px;
+  color: #4a5568;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+#copy-wrapper {
+  background-color: #e7ecf4;
+  position: absolute;
+  right: 10px;
+  top: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 20px;
+  color: #7d848e;
+  transition: background-color 0.3s ease;
+}
+
+#copy-wrapper:hover {
+  background-color: #7a7b7e;
+  color: white;
+}
+
+.options-container {
+  width: 100%;
+  background-color: white;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem 1rem;
+}
+
+.option {
+  display: flex;
+  justify-content: space-between;
+}
+
+.range-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="range"] {
+  height: 5px;
+  accent-color: #315376;
+  cursor: pointer;
+  flex: 1;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  height: 1.3rem;
+  width: 1.3rem;
+  accent-color: #315376;
+  border: 1px solid #315376;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #315376;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "\2714";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 0.7rem;
+}
+
+#length {
+  color: red;
+}
+
+#length-value {
+  color: #496a83;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.value-wrapper {
+  display: flex;
+  align-items : center ; 
+  justify-content : center ; 
+  background-color: #e2eaee;
+  height : 30px ; 
+  width : 30px ; 
+  border-radius : 4px ; 
+}
+
+label {
+  font-weight: 500;
+  color: #606060;
+}
+
+#generate-button {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  border-radius: 10px;
+  outline: 0;
+  border: 0;
+  font-weight: 500;
+  color: white;
+  background: linear-gradient(90deg, #2f5677, #4d4576);
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#generate-button:hover {
+  transform: translateY(-2px);
+}
+
+#generate-button:active {
+  transform: translateY(0px);
+}
+
+.password-strength {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+#pass-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+#strength-progress {
+  height: 10px;
+  border-radius: 20px;
+  background-color: #edf2f7;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  position: relative;
+}
+
+#password-strength {
+  font-weight: 600;
+}
+
+#progress {
+  height: 100%;
+  width: 50%;
+  border-radius: 20px;
+  position: absolute;
+  background-color: var(--strong-color);
+  transition: all 0.3s ease;
+}
+
+@media screen and (max-width: 425px) {
+  .main-app {
+    padding: 1rem;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    margin: 0 1rem;
+  }
+
+  #password-title {
+    font-size: 1.5rem;
+  }
+
+  label {
+    font-size: 0.9rem;
+  }
+
+  .option {
+    gap: 1rem;
+  }
+}
