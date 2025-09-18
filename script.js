@@ -17,7 +17,7 @@ const numberCharacters = "0123456789";
 const symbolCharacters = "!@#$%^&*()-_=+[]{}|;:,.<>?/";
 
 lengthSlider.addEventListener("input", () => {
-  lengthValue.textContent = lengthSlider.value;
+  lengthValue.textContent = lengthSlider.value ;
 });
 
 const updateStrengthBar = (finalPassWord) => {
